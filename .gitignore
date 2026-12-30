@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.exe
+*.spec
+backup-*/
+build/
+dist/
+.work/
+.icon-build/
+.vscode/
+.idea/
+*.ini
+.env
+Thumbs.db
+desktop.ini
