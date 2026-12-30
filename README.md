@@ -60,3 +60,7 @@ Start-Process .\dist\NetSpeedWidget.exe -ArgumentList '--check' -Wait -PassThru
 ```
 
 The check renders the widget and settings using temporary preferences, without sending pings. A successful check returns exit code 0.
+
+## License
+
+NetSpeedWidget is released under the [MIT License](LICENSE). Third-party libraries retain their own licenses.
